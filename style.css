@@ -1,0 +1,134 @@
+/* style.css */
+
+:root{
+  --bg:#f5f4ef;
+  --card:#ffffff;
+  --text:#1a1a18;
+  --sub:#666;
+  --accent:#e8a020;
+  --border:#ddd;
+}
+
+body{
+  margin:0;
+  padding:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:0.3s;
+}
+
+body.dark-mode{
+  --bg:#111;
+  --card:#222;
+  --text:#fff;
+  --sub:#bbb;
+  --border:#444;
+}
+
+.dashboard{
+  text-align:center;
+  padding:40px 20px;
+}
+
+.room-label{
+  font-size:14px;
+  color:var(--sub);
+}
+
+.title{
+  font-size:35px;
+  margin:10px 0;
+}
+
+.status-pill{
+  display:inline-block;
+  padding:8px 15px;
+  border:1px solid var(--border);
+  border-radius:20px;
+  margin-bottom:25px;
+}
+
+.dot{
+  height:10px;
+  width:10px;
+  background:green;
+  display:inline-block;
+  border-radius:50%;
+}
+
+body.dark-mode .dot{
+  background:red;
+}
+
+.controls-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  padding:20px;
+  border-radius:15px;
+  width:300px;
+  margin:auto;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:none;
+  cursor:pointer;
+  border-radius:8px;
+}
+
+.btn-power{
+  background:black;
+  color:white;
+}
+
+body.dark-mode .btn-power{
+  background:white;
+  color:black;
+}
+
+.btn-hide{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text);
+}
+
+.fan-section{
+  margin-top:30px;
+}
+
+.fan-label{
+  display:block;
+  margin-bottom:10px;
+  color:var(--sub);
+}
+
+.fan-svg{
+  width:120px;
+  height:120px;
+  animation:spin 3s linear infinite;
+}
+
+body.dark-mode .fan-svg{
+  animation-play-state:paused;
+}
+
+.fan-blade{
+  fill:#d0cfc8;
+  stroke:#aaa;
+}
+
+.fan-hub{
+  fill:#999;
+}
+
+.fan-center{
+  fill:orange;
+}
+
+@keyframes spin{
+  from{transform:rotate(0deg);}
+  to{transform:rotate(360deg);}
+}

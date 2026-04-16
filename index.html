@@ -1,0 +1,62 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Home Dashboard</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <p class="room-label">Living Room · Zone A</p>
+    <h1 class="title">Smart Home</h1>
+
+    <div class="status-pill">
+      <span class="dot"></span>
+      <span id="status-text">LIGHTS ON</span>
+    </div>
+
+    <div class="controls-card">
+      <button class="btn-power" id="btn-toggle">⏻ Toggle Power</button>
+      <div class="divider"></div>
+      <button class="btn-hide" id="btn-hide">Hide Controls</button>
+    </div>
+
+    <div class="fan-section" id="fan-section">
+      <span class="fan-label">Ceiling Fan</span>
+
+      <svg class="fan-svg" viewBox="0 0 110 110">
+        <g transform="rotate(0 55 55)">
+          <ellipse class="fan-blade" cx="55" cy="27" rx="10" ry="23"/>
+        </g>
+        <g transform="rotate(90 55 55)">
+          <ellipse class="fan-blade" cx="55" cy="27" rx="10" ry="23"/>
+        </g>
+        <g transform="rotate(180 55 55)">
+          <ellipse class="fan-blade" cx="55" cy="27" rx="10" ry="23"/>
+        </g>
+        <g transform="rotate(270 55 55)">
+          <ellipse class="fan-blade" cx="55" cy="27" rx="10" ry="23"/>
+        </g>
+
+        <circle class="fan-hub" cx="55" cy="55" r="14"/>
+        <circle class="fan-center" cx="55" cy="55" r="6"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- JS File -->
+   <script src="jquery link"></script>
+  <script src="script.js"></script>
+</body>
+</html>
